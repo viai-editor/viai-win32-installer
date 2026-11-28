@@ -862,7 +862,7 @@ jobs:
         TAG=${{ steps.changelog.outputs.tag }}
 
         # The link opens the post editor of X with this text.
-        text="ViAI: win32-installer ${TAG} has been released.  #ViAI #Vim
+        text="ViAI (Vim Advanced Integrated): win32-installer ${TAG} has been released.  #ViAI #Vim
         https://github.com/${{ github.repository }}/releases/tag/${TAG}"
         intent=https://x.com/intent/post?text=
         for ((i = 0; i < ${#text}; i++)); do
@@ -912,7 +912,7 @@ jobs:
           echo "${COL_YELLOW}The secrets for Bluesky are not set, not posting.${COL_RESET}"
           exit 0
         fi
-        python3 scripts/post_to_bluesky.py "ViAI: win32-installer ${TAG} has been released.  #ViAI #Vim
+        python3 scripts/post_to_bluesky.py "ViAI (Vim Advanced Integrated): win32-installer ${TAG} has been released.  #ViAI #Vim
         https://github.com/${{ github.repository }}/releases/tag/${TAG}"
 
 # vim: ts=2 sw=2 sts=2 et
